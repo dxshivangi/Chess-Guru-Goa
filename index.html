@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chess Guru Goa Academy – Train with Prakash Vikram Singh</title>
+  <meta name="description" content="Chess Guru Goa Academy – Goa's top chess coaching academy run by Prakash Vikram Singh. Branches in Panaji & Margao. Online & offline classes for all ages." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <img src="newlogo" alt="Chess Guru Goa" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-main">Chess Guru <span class="logo-goa">Goa</span></span>
+          <span class="logo-sub">Academy · Est. 2017</span>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#programs" class="nav-link">Programs</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="enroll.html" class="btn btn-primary nav-cta">Enroll Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="chess-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-text-side">
+        <div class="hero-badge">
+          <span class="badge-dot"></span> Goa's Premier Chess Academy · Est. 2017
+        </div>
+        <h1 class="hero-title">
+          Train Like a<br /><span class="highlight">Champion</span><br />in Goa
+        </h1>
+        <p class="hero-subtitle">
+          Expert chess coaching by <strong>Prakash Vikram Singh</strong> — FIDE-rated coach and Goa's most trusted chess trainer. Branches in <strong>Panaji</strong> and <strong>Margao</strong>. Online classes available nationwide.
+        </p>
+        <div class="hero-actions">
+          <a href="enroll.html" class="btn btn-primary btn-lg">Book Free Trial Class</a>
+          <a href="https://wa.me/918178256152" target="_blank" rel="noopener" class="btn btn-outline btn-lg">
+            <span class="wa-icon">💬</span> WhatsApp Us
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">7+</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">IM</span>
+            <span class="stat-label">Produced Intl. Master</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4.9★ </span>
+            <span class="stat-label">JustDial Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Branches in Goa</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-board-side">
+        <div class="hero-board-wrap">
+          <div class="chess-board-mini" id="chessBoard"></div>
+          <div class="hero-board-glow"></div>
+        </div>
+        <div class="hero-float-card card-top">
+          <span class="card-icon">🏆</span>
+          <div>
+            <strong>Ethan Vaz</strong>
+            <span>Youngest IM from Goa</span>
+          </div>
+        </div>
+        <div class="hero-float-card card-bottom">
+          <span class="card-icon">🌍</span>
+          <div>
+            <strong>Prayank Gaonkar</strong>
+            <span>Commonwealth Runner-Up 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ANNOUNCEMENT BANNER ===== -->
+  <div class="banner">
+    <div class="banner-inner">
+      <span class="banner-icon">♟</span>
+      <span>New Batches Starting — Panaji &amp; Margao</span>
+      <span class="banner-divider">|</span>
+      <span class="banner-icon">♟</span>
+      <span>Online Classes Available Pan-India</span>
+      <span class="banner-divider">|</span>
+      <span class="banner-icon">♟</span>
+      <span>Call / WhatsApp: <a href="tel:+918178256152" style="color:inherit;font-weight:700;">+91 81782 56152</a></span>
+      <span class="banner-divider">|</span>
+      <span class="banner-icon">♟</span>
+      <span>Weekly Lichess Tournaments for Students</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="chess-board-visual">
+          <div class="board-wrapper">
+            <div class="about-board-placeholder">
+              <img src="founderimage.png" alt="Prakash Vikram Singh" class="about-founder-img" />
+              <div class="about-founder-overlay">
+                <div class="about-founder-name">Prakash Vikram Singh</div>
+                <div class="about-founder-title">Founder &amp; Head Coach</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">Where Goa Learns to <span class="highlight">Think Deeper</span></h2>
+        <p class="about-text">
+          Chess Guru Goa Academy was founded in <strong>2017</strong> by <strong>Prakash Vikram Singh</strong>, a FIDE-rated chess player passionate about bringing world-class chess coaching to Goa. What started as a small initiative has grown into Goa's most trusted chess academy.
+        </p>
+        <p class="about-text">
+          With two branches — in <strong>Panaji (North Goa)</strong> and <strong>Margao (South Goa)</strong> — plus online classes, the academy has produced standout players including <strong>International Master Ethan Vaz</strong> and <strong>Commonwealth Runner-Up Prayank Gaonkar</strong>.
+        </p>
+        <div class="about-features">
+          <div class="feature-item">
+            <div class="feature-icon">🎯</div>
+            <div>
+              <strong>Structured Curriculum</strong>
+              <p>Beginner to advanced — level-based progressive learning</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">👥</div>
+            <div>
+              <strong>Personal Attention</strong>
+              <p>Small batches · 1-on-1 sessions available</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🖥️</div>
+            <div>
+              <strong>Online &amp; Offline</strong>
+              <p>Lichess-powered online classes + in-person coaching</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🌍</div>
+            <div>
+              <strong>International Exposure</strong>
+              <p>Students competing in Asian, Commonwealth &amp; World events</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Join Chess Guru Goa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLASSES ===== -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Join Our Classes</div>
+        <h2 class="section-title">3 Ways to <span class="highlight">Learn Chess</span></h2>
+        <p class="section-desc">Choose your preferred mode — Margao, Panaji, or Online.</p>
+      </div>
+
+      <div class="classes-grid">
+
+        <!-- MARGAO -->
+        <div class="class-card">
+          <div class="class-header">
+            <div class="class-icon">📍</div>
+            <div>
+              <div class="class-type">Offline · South Goa</div>
+              <h3 class="class-title">Margao Branch</h3>
+            </div>
+          </div>
+          <div class="fee-box">
+            <div class="fee-item">
+              <span class="fee-label">Monthly Fee</span>
+              <span class="fee-value">₹2,000</span>
+            </div>
+            <div class="fee-divider"></div>
+            <div class="fee-item">
+              <span class="fee-label">Registration Fee</span>
+              <span class="fee-value">₹1,000</span>
+            </div>
+          </div>
+          <div class="schedule-block">
+            <div class="schedule-row">
+              <span class="sch-icon">📅</span>
+              <div>
+                <strong>Days</strong>
+                <span>Monday · Tuesday · Wednesday · Friday</span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">🕓</span>
+              <div>
+                <strong>Time</strong>
+                <span>4:00 PM – 8:00 PM &nbsp;<em>(2-hour batch)</em></span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <a href="https://goo.gl/maps/boGxoceSK9rvdYkr5" target="_blank" rel="noopener" class="map-link">View on Google Maps ↗</a>
+              </div>
+            </div>
+          </div>
+          <div class="parking-notice">
+            🚗 Kindly park vehicles <strong>outside the gate</strong>. Bikes &amp; cars not allowed inside.
+          </div>
+          <a href="enroll.html" class="btn btn-primary program-btn">Register Now</a>
+        </div>
+
+        <!-- PANAJI -->
+        <div class="class-card class-card-featured">
+          <div class="class-badge">North Goa</div>
+          <div class="class-header">
+            <div class="class-icon">📍</div>
+            <div>
+              <div class="class-type">Offline · North Goa</div>
+              <h3 class="class-title">Panaji Branch</h3>
+            </div>
+          </div>
+          <div class="fee-box">
+            <div class="fee-item">
+              <span class="fee-label">Monthly Fee</span>
+              <span class="fee-value">₹2,000</span>
+            </div>
+            <div class="fee-divider"></div>
+            <div class="fee-item">
+              <span class="fee-label">Registration Fee</span>
+              <span class="fee-value">₹1,000</span>
+            </div>
+          </div>
+          <div class="schedule-block">
+            <div class="schedule-row">
+              <span class="sch-icon">📅</span>
+              <div>
+                <strong>Days</strong>
+                <span>Tuesday &amp; Thursday</span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">🕓</span>
+              <div>
+                <strong>Time</strong>
+                <span>4:15 PM – 7:00 PM &nbsp;<em>(2-hour batch)</em></span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <a href="https://maps.app.goo.gl/EhxwbaHhBSMXGjX26" target="_blank" rel="noopener" class="map-link">View on Google Maps ↗</a>
+              </div>
+            </div>
+          </div>
+          <a href="enroll.html" class="btn btn-primary program-btn">Register Now</a>
+        </div>
+
+        <!-- ONLINE -->
+        <div class="class-card">
+          <div class="class-header">
+            <div class="class-icon">💻</div>
+            <div>
+              <div class="class-type">Online · Pan-India</div>
+              <h3 class="class-title">Online Classes</h3>
+            </div>
+          </div>
+          <div class="fee-box">
+            <div class="fee-item">
+              <span class="fee-label">Monthly Fee</span>
+              <span class="fee-value">₹2,000</span>
+            </div>
+            <div class="fee-divider"></div>
+            <div class="fee-item">
+              <span class="fee-label">Registration Fee</span>
+              <span class="fee-value">₹1,000</span>
+            </div>
+          </div>
+          <div class="schedule-block">
+            <div class="schedule-row">
+              <span class="sch-icon">📅</span>
+              <div>
+                <strong>Days</strong>
+                <span>Monday · Wednesday · Friday</span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">🕓</span>
+              <div>
+                <strong>Batches (pick one)</strong>
+                <span class="batch-list">
+                  <span class="batch-pill">Batch 1 — 3:00 PM</span>
+                  <span class="batch-pill">Batch 2 — 4:00 PM</span>
+                  <span class="batch-pill">Batch 3 — 6:00 PM</span>
+                </span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">⚔️</span>
+              <div>
+                <strong>Practice Tournament</strong>
+                <span>Every <strong>Thursday 4:30 PM</strong> on Lichess</span>
+              </div>
+            </div>
+            <div class="schedule-row">
+              <span class="sch-icon">🎥</span>
+              <div>
+                <strong>Platform</strong>
+                <span>Zoom (daily link on your email) · Session recordings available</span>
+              </div>
+            </div>
+          </div>
+          <a href="enroll.html" class="btn btn-primary program-btn">Register Now</a>
+        </div>
+
+      </div><!-- /classes-grid -->
+
+    </div>
+  </section>
+
+  <!-- ===== COACH ===== -->
+  <section class="section coaches" id="coaches">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Head Coach &amp; Founder</div>
+        <h2 class="section-title">Meet <span class="highlight">Prakash Vikram Singh</span></h2>
+        <p class="section-desc">The mind behind Chess Guru Goa and the coach who shaped Goa's best chess players.</p>
+      </div>
+      <div class="founder-layout">
+        <div class="founder-card-main">
+          <div class="founder-avatar-wrap">
+            <img src="prakash.jpg" alt="Prakash Vikram Singh" class="founder-photo" />
+          </div>
+          <div class="founder-details">
+            <h2 class="founder-name">Prakash Vikram Singh</h2>
+            <p class="founder-role">Founder &amp; Head Coach, Chess Guru Goa Academy</p>
+            <div class="founder-badges">
+              <span class="rating-badge">FIDE Rated</span>
+              <span class="rating-badge">Founded 2017</span>
+            </div>
+            <p class="founder-bio">
+              Prakash Vikram Singh holds a BTech in Electronics but followed his true passion — chess. Since founding Chess Guru Goa Academy in 2017, he has dedicated himself to producing tournament-ready chess players from Goa.
+            </p>
+            <p class="founder-bio">
+              Under his coaching, students have won multiple Goa State Championships, represented India at the Asian Schools Chess Championship, and achieved national and international rankings. His most celebrated student, <strong>Ethan Vaz</strong>, became one of India's youngest International Masters.
+            </p>
+            <div class="founder-tags">
+              <span>Tournament Preparation</span>
+              <span>Opening Theory</span>
+              <span>Youth Development</span>
+              <span>Rapid &amp; Blitz</span>
+              <span>Endgame Mastery</span>
+              <span>Online Coaching</span>
+            </div>
+          </div>
+        </div>
+        <div class="founder-stats-grid">
+          <div class="founder-stat-card">
+            <span class="fsc-icon">🏅</span>
+            <strong>20+</strong>
+            <span>Goa State Championship Titles (students)</span>
+          </div>
+          <div class="founder-stat-card">
+            <span class="fsc-icon">🌍</span>
+            <strong>IM</strong>
+            <span>International Master produced (Ethan Vaz)</span>
+          </div>
+          <div class="founder-stat-card">
+            <span class="fsc-icon">🥈</span>
+            <strong>CWC</strong>
+            <span>Commonwealth Runner-Up 2025 (Prayank Gaonkar)</span>
+          </div>
+          <div class="founder-stat-card">
+            <span class="fsc-icon">⭐</span>
+            <strong>4.9</strong>
+            <span>JustDial Rating (23 reviews)</span>
+          </div>
+          <div class="founder-stat-card">
+            <span class="fsc-icon">📍</span>
+            <strong>2</strong>
+            <span>Branches — Panaji &amp; Margao</span>
+          </div>
+          <div class="founder-stat-card">
+            <span class="fsc-icon">🏫</span>
+            <strong>7+</strong>
+            <span>Years of coaching excellence</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Student Achievements</div>
+        <h2 class="section-title">Champions We've <span class="highlight">Produced</span></h2>
+        <p class="section-desc">Our students compete and win at state, national and international levels.</p>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card achievement-hero">
+          <div class="ach-photo"><img src="ethan.jpeg" alt="Ethan Vaz" /></div>
+          <div class="ach-content">
+            <div class="ach-tag">International Master</div>
+            <h3>Ethan Vaz</h3>
+            <p>Trained by Prakash Vikram Singh since 2017. Six-time Goa State Champion (ages 7–13). Won Team Gold at the <strong>Asian Schools Chess Championship 2021</strong>. Became a <strong>FIDE Master</strong> and then an <strong>International Master (IM)</strong> in 2024 — among the youngest IMs from Goa. Rating surged from 1384 to 2400+ in under 2 years.</p>
+            <div class="ach-badges">
+              <span>6× State Champion</span>
+              <span>Asian Schools Gold</span>
+              <span>IM 2024</span>
+              <span>Rating 2400+</span>
+            </div>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-photo"><img src="prayank.JPG" alt="Prayank Pradeep Gaonkar" /></div>
+          <div class="ach-content">
+            <div class="ach-tag">Commonwealth Runner-Up</div>
+            <h3>Prayank Pradeep Gaonkar</h3>
+            <p>8-year-old prodigy trained at the Margao branch. <strong>Runner-Up at Commonwealth Chess Championship 2025</strong> (Under-8 Open) in Malaysia, scoring 6.5/9. Has competed internationally in Georgia, Kazakhstan, Malaysia and across India.</p>
+            <div class="ach-badges">
+              <span>CWC 2025 Runner-Up</span>
+              <span>Under-8 Open</span>
+              <span>International Player</span>
+            </div>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <div class="ach-photo"><img src="saras.jpeg" alt="Saras Summer Powar" /></div>
+          <div class="ach-content">
+            <div class="ach-tag">Tournament Champion</div>
+            <h3>Saras Summer Powar</h3>
+            <p>Goa State Champion. Won the <strong>Late Lt. Cdr. Gopal Sukhtankar Memorial Open Rapid FIDE Rating Chess 2025</strong> held at Menezes Braganza Hall, Panaji — scoring a perfect 8 points.</p>
+            <div class="ach-badges">
+              <span>State Champion</span>
+              <span>FIDE Rated Event Winner</span>
+            </div>
+          </div>
+        </div>
+           <div class="achievement-card">
+          <div class="ach-photo"><img src="diya.jpg" alt="Diya Digamber Sawal" /></div>
+          <div class="ach-content">
+            <div class="ach-tag">Asian School champion</div>
+            <h3>Diya Digamber Sawal</h3>
+            <p>Goa State Champion trained at the Margao branch. <strong>Won Gold at the Western Asia Youth Championship (Under-6 Girls) with a perfect 7.0/7. </strong> Earned two Golds, two Silvers and a Bronze at the Asian Schools Chess Championships 2022, and the National Schools title (Under-10 Girls).</p>
+            <div class="ach-badges">
+              <span>National Champion</span>
+              <span>State Champion</span>
+              <span>Asian Schools Medallist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section whyus">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Why Choose Us</div>
+        <h2 class="section-title">The Chess Guru Goa <span class="highlight">Advantage</span></h2>
+      </div>
+      <div class="whyus-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Proven Results</h3>
+          <p>IMs, Commonwealth medalists, and state champions produced since 2017. Real results, not just promises.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Expert Coaching</h3>
+          <p>Direct coaching from FIDE-rated founder Prakash Vikram Singh — not outsourced or franchise-based.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Modern Training Tools</h3>
+          <p>Lichess online platform, Stockfish engine analysis, ChessBase — all used to sharpen your game.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>2 Goa Branches</h3>
+          <p>Convenient locations in Panaji (Near Caculo Mall) and Margao (Near Yashodhan Hospital &amp; St. Joseph School).</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">05</div>
+          <h3>Weekly Tournaments</h3>
+          <p>Regular in-house and Lichess online tournaments to keep students competitive and sharp year-round.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">06</div>
+          <h3>Hindi &amp; English</h3>
+          <p>Classes conducted in both Hindi and English — accessible for all students across Goa and online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Gallery</div>
+        <h2 class="section-title">Life at <span class="highlight">Chess Guru Goa</span></h2>
+        <p class="section-desc">Follow us on Instagram <a href="https://www.instagram.com/chessgurugoa/" target="_blank" rel="noopener" style="color:var(--gold)">@chessgurugoa</a> for the latest updates, student wins and tournament coverage.</p>
+      </div>
+      <div class="gallery-grid">
+
+        <div class="gallery-item gallery-large">
+          <div class="gallery-img-real">
+            <img src="IMG_8613.jpeg" alt="Chess Guru Goa students group photo" />
+            <div class="gallery-overlay"><span>🏆 Academy Students — Champions Together</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-real">
+            <img src="IMG_0783.jpeg" alt="Prakash Vikram Singh – Head Coach" />
+            <div class="gallery-overlay"><span>🥇 Prakash Vikram Singh – Best Academy Award</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-real">
+            <img src="IMG_0244.jpeg" alt="National Under-07 Champion 2025" />
+            <div class="gallery-overlay"><span>🏅 National U7 Champion 2025 · ₹50,000 Prize</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-real">
+            <img src="IMG_4863.jpeg" alt="Trophy winners with Coach Prakash" />
+            <div class="gallery-overlay"><span>🏆 Tournament Winners with Coach Prakash</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-real">
+            <img src="565036e5-fee1-4699-8e6f-8584bdd2d225.jpeg" alt="Airport welcome — student with medal" style="object-position:center 10%" />
+            <div class="gallery-overlay"><span>✈️ Airport Welcome — Student Returns with Medal</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-large-2">
+          <div class="gallery-img-real">
+            <img src="d42d3bf1-b5e2-4339-b0a7-e2b1c8704f4d.jpeg" alt="Airport felicitation — student with flowers" style="object-position:center 10%" />
+            <div class="gallery-overlay"><span>🌸 Airport Felicitation — National Level Achievement</span></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="gallery-social-cta">
+        <a href="https://www.instagram.com/chessgurugoa/" target="_blank" rel="noopener" class="btn btn-outline">
+          Follow @chessgurugoa on Instagram
+        </a>
+        <a href="https://www.facebook.com/chessgurugoa/" target="_blank" rel="noopener" class="btn btn-outline">
+          Like us on Facebook
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Reviews</div>
+        <h2 class="section-title">Rated <span class="highlight">4.9 ★ on JustDial</span></h2>
+        <p class="section-desc">What students and parents say about Chess Guru Goa Academy.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Prakash sir is very dedicated and supportive. My son joined as a complete beginner and is now competing in state tournaments. The improvement has been remarkable."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div>
+              <strong>Rekha S.</strong>
+              <span>Parent · Panaji, Goa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-featured">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Professional and knowledgeable coach. The way Prakash sir explains complex positions with such clarity is outstanding. My game went from casual to tournament-level in just one year. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Aditya N.</strong>
+              <span>Student · Margao, Goa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The online classes on Lichess are very interactive and effective. My daughter has improved her speed, focus, and memory since joining. Chess Guru Goa is the best decision we made!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <strong>Sunita P.</strong>
+              <span>Parent · Vasco, Goa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"I travel to Panaji just for Prakash sir's classes. The structured learning and regular tournaments have helped me earn my first FIDE rating. The academy is truly world-class."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">V</div>
+            <div>
+              <strong>Vikram D.</strong>
+              <span>Student · Mapusa, Goa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Our school partnered with Chess Guru Goa and the results have been phenomenal. Students are more focused, patient and disciplined — chess has transformed their academic performance too."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <strong>Mrs. Mendes</strong>
+              <span>Principal · Goa School</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Best chess coaching in Goa, no doubt. Prakash sir is passionate, patient and knows exactly how to push each student to their potential. My rating has improved by 400 points!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div>
+              <strong>Prashant L.</strong>
+              <span>Student · Ponda, Goa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="container cta-content">
+      <div class="cta-pieces">♚ ♛ ♜ ♝ ♞ ♟</div>
+      <h2>Ready to Make Your <span class="highlight">First Move?</span></h2>
+      <p>Join Chess Guru Goa Academy today. First trial class is absolutely <strong>FREE</strong> — for online and offline students.</p>
+      <div class="cta-actions">
+        <a href="enroll.html" class="btn btn-primary btn-lg">Register Now — Free Trial</a>
+        <a href="https://wa.me/918178256152" target="_blank" rel="noopener" class="btn btn-white btn-lg">WhatsApp: +91 81782 56152</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Two Branches, <span class="highlight">One Mission</span></h2>
+        <p class="contact-desc">Visit us at either branch or reach us online. First trial class is free — no commitment required!</p>
+
+        <div class="branch-cards">
+          <div class="branch-card">
+            <div class="branch-title">📍 Panaji Branch</div>
+            <p>F-9, First Floor, Sterling Apartment,<br />St. Inez Road, Near Caculo Mall, Panaji – 403001</p>
+            <span class="branch-timing">Tue &amp; Thu · 4:15 PM – 7:00 PM</span><br />
+            <a href="https://maps.app.goo.gl/EhxwbaHhBSMXGjX26" target="_blank" rel="noopener" class="map-link" style="font-size:0.8rem;">View on Google Maps ↗</a>
+          </div>
+          <div class="branch-card">
+            <div class="branch-title">📍 Margao Branch</div>
+            <p>Govardhan Society, A.N. Road,<br />Opp. Yashodhan Hospital, Aquem Alto, Margao – 403601</p>
+            <span class="branch-timing">Mon · Tue · Wed · Fri · 4:00 PM – 8:00 PM</span><br />
+            <a href="https://goo.gl/maps/boGxoceSK9rvdYkr5" target="_blank" rel="noopener" class="map-link" style="font-size:0.8rem;">View on Google Maps ↗</a>
+          </div>
+          <div class="branch-card">
+            <div class="branch-title">💻 Online Classes</div>
+            <p>Mon · Wed · Fri — Batches at 3 PM, 4 PM &amp; 6 PM<br />Thursday 4:30 PM — Lichess Practice Tournament</p>
+            <span class="branch-timing">Pan-India · Zoom sessions · Recordings available</span>
+          </div>
+        </div>
+       
+      </div>
+      <div class="contact-form-wrap">
+        <div class="enroll-box">
+          <div class="enroll-title">✨ Enroll Today</div>
+          <p class="enroll-subtitle">Fill the official registration form — takes less than 2 minutes!</p>
+          <a href="enroll.html" class="btn btn-primary btn-block enroll-btn">
+            📝 Open Registration Form
+          </a>
+
+          <div class="enroll-steps">
+            <div class="estep"><span class="estep-num">1</span><span>Fill the Google Form above</span></div>
+            <div class="estep"><span class="estep-num">2</span><span>Attend your <strong>first class free</strong> — no risk!</span></div>
+            <div class="estep"><span class="estep-num">3</span><span>Pay ₹1,000 registration fee to start the classes.</span></div>
+          </div>
+
+          <div class="enroll-or">— OR contact us directly —</div>
+
+          <div class="enroll-actions">
+            <a href="https://wa.me/918178256152?text=Hi%20Prakash%20sir%2C%20I%20want%20to%20join%20Chess%20Guru%20Goa!" target="_blank" rel="noopener" class="btn btn-outline enroll-wa">
+              💬 WhatsApp Us
+            </a>
+            <a href="tel:+918178256152" class="btn btn-outline">
+              📞 Call +91 81782 56152
+            </a>
+          </div>
+
+          <div class="enroll-social">
+            <a href="https://www.facebook.com/chessgurugoa/" target="_blank" rel="noopener">Facebook</a>
+            <span>·</span>
+            <a href="https://www.instagram.com/chessgurugoa/" target="_blank" rel="noopener">Instagram @chessgurugoa</a>
+            <span>·</span>
+            <a href="https://lichess.org/team/chess-guru-goa-academy" target="_blank" rel="noopener">Lichess Team</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <div class="logo-board">
+            <div class="lb-sq lb-d"></div><div class="lb-sq lb-l"></div>
+            <div class="lb-sq lb-l"></div><div class="lb-sq lb-d"></div>
+            <div class="lb-king">♚</div>
+          </div>
+          <div class="logo-text">
+            <span class="logo-main">Chess Guru <span class="logo-goa">Goa</span></span>
+            <span class="logo-sub">Academy · Est. 2017</span>
+          </div>
+        </a>
+        <p class="footer-tagline">Goa's premier chess academy — shaping champions since 2017. Coached by Prakash Vikram Singh.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/chessgurugoa/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/chessgurugoa/" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+          <a href="https://wa.me/918178256152" target="_blank" rel="noopener" aria-label="WhatsApp">W</a>
+          <a href="https://lichess.org/team/chess-guru-goa-academy" target="_blank" rel="noopener" aria-label="Lichess">♟</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Classes</h4>
+        <ul>
+          <li><a href="#programs">📍 Margao Branch</a></li>
+          <li><a href="#programs">📍 Panaji Branch</a></li>
+          <li><a href="#programs">💻 Online Classes</a></li>
+          <li><a href="enroll.html">📝 Register Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📍 Panaji: Sterling Apt, St. Inez Rd,<br />Near Caculo Mall, Goa – 403001</p>
+        <p>📍 Margao: Govardhan Society,<br />A.N. Road, Aquem Alto, Goa – 403601</p>
+        <p>📞 <a href="tel:+918178256152">+91 81782 56152</a></p>
+        <p>✉️ <a href="mailto:chessgurugoa@gmail.com">chessgurugoa@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Chess Guru Goa Academy · Prakash Vikram Singh. All rights reserved.</p>
+        <p>Affiliated with AICF &amp; Goa Chess Association</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
